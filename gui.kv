@@ -1,0 +1,136 @@
+
+<ScManager>:
+	Sc_Text:
+		id: sc_txt
+		name: "sc_txt"
+
+<Sc_Text>:
+	view_txt: view_txt
+	ob_txt: ob_txt
+	btn_backspace: btn_backspace
+	BoxLayout:		
+		BoxLayout:
+			orientation: "vertical"
+			BoxLayout:
+				orientation: "horizontal"
+				size_hint_y: 0.1
+			BoxLayout:
+				orientation: "horizontal"
+				TextInput:	
+					font_size:  25			
+					id: view_txt
+					hint_text: "Read Text"
+					disabled: True
+			BoxLayout:
+				orientation: "horizontal"
+				TxtEditor:
+					font_size: 25
+					text: ""
+					hint_text: "Edit Text"
+					id: ob_txt	
+				BtnSpace:
+					id: btn_space
+					text: 'SPACE'
+					size_hint_x: 0.3
+				BtnBackspace:
+					id: btn_backspace
+					size_hint_x: 0.3
+					text: "<<"
+					on_release:
+						ob_txt.do_backspace(from_undo=True)
+						view_txt.text = ob_txt.text
+			GridLayout:
+				cols: 10
+				rows: 8
+				BtnAction:
+					text: "1"
+				BtnAction:
+					text: "2"
+				BtnAction:
+					text: "3"
+				BtnAction:
+					text: "4"
+				BtnAction:
+					text: "5"
+				BtnAction:
+					text: "6"
+				BtnAction:
+					text: "7"
+				BtnAction:
+					text: "8"
+				BtnAction:
+					text: "9"
+				BtnAction:
+					text: "0"
+				BtnAction:
+					text: "a"
+				BtnAction:
+					text: "b"
+				BtnAction:
+					text: "c"
+				BtnAction:
+					text: "d"
+				BtnAction:
+					text: "e"
+				BtnAction:
+					text: "f"
+				BtnAction:
+					text: "g"
+				BtnAction:
+					text: "h"
+				BtnAction:
+					text: "i"
+				BtnAction:
+					text: "j"
+				BtnAction:
+					text: "k"
+				BtnAction:
+					text: "l"
+				BtnAction:
+					text: "m"
+				BtnAction:
+					text: "n"
+				BtnAction:
+					text: "o"
+				BtnAction:
+					text: "p"
+				BtnAction:
+					text: "q"
+				BtnAction:
+					text: "r"
+				BtnAction:
+					text: "s"
+				BtnAction:
+					text: "t"
+				BtnAction:
+					text: "u"
+				BtnAction:
+					text: "v"
+				BtnAction:
+					text: "x"
+				BtnAction:
+					text: "y"
+				BtnAction:
+					text: "w"
+				BtnAction:
+					text: "z"
+				BtnAction:
+					text: "="
+				BtnAction:
+					text: "("
+				BtnAction:
+					text: ")"				
+				BtnAction:
+					text: "+"
+				BtnAction:
+					text: "-"
+				BtnAction:
+					text: "*"
+				BtnAction:
+					text: "÷"
+				BtnAction:
+					text: "^"
+				BtnAction:
+					text: "²"
+				BtnAction:
+					text: "³"
